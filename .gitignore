@@ -1,0 +1,10 @@
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+.obsidian/workspace.json
+.obsidian/cache
+.obsidian/plugins/*/data
+.DS_Store
+Thumbs.db
