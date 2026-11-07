@@ -1,0 +1,242 @@
+{
+  "main": {
+    "id": "4b8a58473cd90e0e",
+    "type": "split",
+    "children": [
+      {
+        "id": "77e76e03dbdebeed",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e06307e2de544826",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "刑法/背书/刑法/侵犯人身民主权利/名誉隐私.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "名誉隐私"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3f424053e2c3a63b",
+    "type": "split",
+    "children": [
+      {
+        "id": "e390b1c67fdb90c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b006e36271f3af66",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "209b004fec890f8b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "de93bad38a1d89dd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cc53560b523065e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "4b4b2dbdd1c0cd0c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5d584ecea450b31",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "民法/知识产权.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "3685ff4f3a565bbf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "民法/知识产权.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "fdfa9769d3a0f28c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "98dc76f574d511ec",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "0dc084b3c76752ca",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "民法/知识产权.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "05f394a84efddaeb",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "switcher:打开快速切换": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "b006e36271f3af66",
+  "lastOpenFiles": [
+    "法制史",
+    "欢迎.md",
+    "刑法/背书/刑法/侵犯人身民主权利/名誉隐私.md",
+    "个人单页.jpg",
+    "户主页.jpg",
+    "刑法/背书/刑法/侵犯人身民主权利/婚姻家庭.md",
+    "刑法/背书/刑法/侵犯财产罪.md",
+    "刑法/背书/刑法",
+    "刑法/背书/刑法/侵犯人身民主权利",
+    "民法/代理.md",
+    "刑法/背书",
+    "政治/多选/社会主义的发展及其规律.md",
+    "政治/多选/资本主义的发展及趋势.md",
+    "政治/多选/资本主义的本质及规律.md",
+    "政治/多选/人类社会及其发展规律.md",
+    "政治/多选/实践与认识及其发展规律.md",
+    "政治/多选/世界的物质性及发展规律.md",
+    "刑法/渎职罪.md",
+    "刑法/贪污贿赂罪.md",
+    "宪法/未命名.md",
+    "刑法/故意犯罪的停止状态.md",
+    "刑法/量刑.md",
+    "法理学/法的渊源效力和分类.md",
+    "法理学/法律部门与法律体系.md",
+    "法理学/法的作用和法的价值.md",
+    "法理学/法的起源和演进.md",
+    "法理学/法的本质和特征.md",
+    "法理学/法学和法理学概述.md",
+    "法理学/法律要素.md",
+    "法理学/法律实施.md",
+    "法理学/法律关系.md",
+    "政治/多选",
+    "政治",
+    "宪法",
+    "刑法",
+    "民法",
+    "法理学"
+  ]
+}
